@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>基于浏览器本地推理的多模型巡检检测应用</title>
+    <meta name="description" content="基于Vue2+ONNX+WebGPU的WHEP视频流双模型实时检测系统">
+    <style>
+      /* 页面加载时的基础样式 */
+      body {
+        height: 100vh;
+        overflow:hidden;
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- HTTPS 警告提示 -->
+    <div id="httpsWarning" style="
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: #ff4444;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      z-index: 9999;
+      font-weight: bold;
+    ">
+      ⚠️ 检测到非安全连接：WebGPU功能需要HTTPS协议或localhost访问。建议使用 https://localhost:3000 或配置HTTPS证书。
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+
+    <script>
+      // 检查协议并显示警告
+      if (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+        const warningElement = document.getElementById('httpsWarning');
+        if (warningElement) {
+          warningElement.style.display = 'block';
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,130 @@
+
+# Node.js 依赖和缓存
+lib/
+node_modules/
+npm-debug.log
+.yarn/
+pnpm-lock.yaml
+=======
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo
+=======
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+>>>>>>> 2d27a2f9e51e17f1ef9ca228df0d43b29faf2aee
+
+# 编辑器相关
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS 系统文件
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# 编译生成的文件
+dist/
+build/
+*.log
+
+# IDE 配置文件
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 忽略预处理器的缓存
+*.cache
+.babel-cache/
+*.pyc
+__pycache__/
+
+# 忽略环境配置文件
+.env
+.env.local
+.env.*.local
+
+# 忽略其他常见的文件
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+# 忽略 IDE 临时文件
+*~
+氮气
+
+# 忽略 Vue CLI 生成的配置文件
+vue.config.js
+
+# 忽略 npm 构建生成的文件
+npm-debug.log
+yarn-error.log
+
+# 忽略 ESLint 配置文件
+.eslintcache
+
+# 忽略 Webpack 配置文件
+webpack.config.js
+
+# 忽略 Babel 配置文件
+.babelrc
+
+# 忽略 PostCSS 配置文件
+postcss.config.js
+
+# 忽略测试结果
+coverage/
+
+# 忽略 Docker 相关文件
+Dockerfile
+.dockerignore
+.docker-compose.yml
+
+# 忽略其他构建工具生成的文件
+*.log
+*.lock
+
+# 忽略其他可能不需要提交的文件
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
